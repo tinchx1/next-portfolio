@@ -179,8 +179,8 @@ export const projects = [
   },
   {
     id: 13,
-    img: "/wildash-games.jpg",
-    imgClassName: "absolute inset-0 z-10 h-full w-full object-cover",
+    img: "/wildash-games-landing.png",
+    imgClassName: "absolute inset-0 z-10 h-full w-full object-contain",
     iconLists: [],
     link: "https://wildashgames.vercel.app/",
     sourceCode: "https://wildashgames.vercel.app/",

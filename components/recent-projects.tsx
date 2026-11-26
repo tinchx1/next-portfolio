@@ -42,6 +42,7 @@ export const RecentProjects = () => {
                     height={imgClassName ? 421 : 300}
                     width={imgClassName ? 206 : 464}
                     src={img}
+                    sizes="(max-width: 639px) 80vw, 570px"
                     alt={t(`${id}.title`)}
                     className={imgClassName ?? 'absolute bottom-0 z-10'}
                   />
