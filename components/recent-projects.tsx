@@ -2,7 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { FaLocationArrow } from 'react-icons/fa6'
 
-import { projects } from '@/data'
+import { projects, type Project } from '@/data'
 import { useTranslations } from 'next-intl'
 
 import { PinContainer } from './ui/3d-pin'
@@ -22,7 +22,7 @@ export const RecentProjects = () => {
 
       <div className="mt-10 flex flex-wrap items-center justify-center gap-x-24 gap-y-8 p-4">
         {projects.map(
-          ({ id, iconLists, img, imgClassName, link, sourceCode }) => (
+          ({ id, iconLists, img, imgClassName, link, sourceCode, linkLabel }: Project) => (
             <div
               key={id}
               className="flex h-[32rem] w-[90vw] items-center justify-center sm:h-[41rem] sm:w-[570px] lg:min-h-[32.5rem]"
@@ -83,7 +83,7 @@ export const RecentProjects = () => {
                       rel="noreferrer noopener"
                       className="flex text-sm text-purple md:text-xs lg:text-xl"
                     >
-                      Source Code
+                      {linkLabel ? t(linkLabel) : 'Source Code'}
                     </Link>
 
                     <FaLocationArrow className="ms-3" color="#cbacf9" />

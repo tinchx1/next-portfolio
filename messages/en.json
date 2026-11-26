@@ -93,6 +93,11 @@
       "10": {
         "title": "Focus & Streak Mobile App",
         "description": "React Native app for daily focus streaks, milestones, and guided sessions with Lottie animations."
+      },
+      "13": {
+        "title": "Wildash Games",
+        "description": "Game studio. Arrow Wind released; Pig Rig, the upcoming title.",
+        "linkLabel": "Visit studio"
       }
     },
     "testimonials": {

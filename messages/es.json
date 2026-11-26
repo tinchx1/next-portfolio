@@ -93,6 +93,11 @@
       "10": {
         "title": "App móvil de enfoque y rachas",
         "description": "App React Native para rachas diarias, hitos de progreso y sesiones guiadas con animaciones Lottie."
+      },
+      "13": {
+        "title": "Wildash Games",
+        "description": "Estudio de videojuegos. Arrow Wind publicado; Pig Rig, próximo título.",
+        "linkLabel": "Visitar estudio"
       }
     },
     "testimonials": {

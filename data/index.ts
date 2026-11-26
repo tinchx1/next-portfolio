@@ -64,6 +64,7 @@ export type Project = {
   link: string
   sourceCode: string
   imgClassName?: string
+  linkLabel?: string
 }
 
 export const projects = [
@@ -175,6 +176,15 @@ export const projects = [
     iconLists: ["/re.svg", "/expo.svg", "/tail.svg", "/lottie.svg"],
     link: "https://apps.apple.com/us/app/unbound-focus-control/id6771602877",
     sourceCode: "https://github.com/tinchx1",
+  },
+  {
+    id: 13,
+    img: "/wildash-games.jpg",
+    imgClassName: "absolute inset-0 z-10 h-full w-full object-cover",
+    iconLists: [],
+    link: "https://wildashgames.vercel.app/",
+    sourceCode: "https://wildashgames.vercel.app/",
+    linkLabel: "13.linkLabel",
   },
 ] satisfies readonly Project[];
 
