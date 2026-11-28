@@ -158,7 +158,7 @@ export const projects = [
       "/express.svg",
       "/postgresql.svg",
     ],
-    link: "https://subastas.desarrollosdelsud.com.ar",
+    link: "https://github.com/tinchx1/dashboard-admin",
     sourceCode: "https://github.com/tinchx1/dashboard-admin",
   },
   {
