@@ -178,9 +178,18 @@ export const projects = [
     sourceCode: "https://github.com/tinchx1",
   },
   {
+    id: 12,
+    img: "/elonga-home.png",
+    imgClassName:
+      "absolute bottom-0 left-1/2 z-10 h-[92%] w-auto max-w-[42%] -translate-x-1/2 rounded-[1rem] object-contain",
+    iconLists: ["/re.svg", "/expo.svg", "/ts.svg", "/cloud.svg"],
+    link: "https://apps.apple.com/app/elonga-para-futbolistas/id6826950818",
+    sourceCode: "https://apps.apple.com/app/elonga-para-futbolistas/id6826950818",
+    linkLabel: "12.linkLabel",
+  },
+  {
     id: 13,
     img: "/wildash-games-landing.png",
-    imgClassName: "absolute inset-0 z-10 h-full w-full object-contain",
     iconLists: [],
     link: "https://wildashgames.vercel.app/",
     sourceCode: "https://wildashgames.vercel.app/",

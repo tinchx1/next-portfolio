@@ -94,6 +94,11 @@
         "title": "App móvil de enfoque y rachas",
         "description": "App React Native para rachas diarias, hitos de progreso y sesiones guiadas con animaciones Lottie."
       },
+      "12": {
+        "title": "Elonga - Estiramientos para futbolistas",
+        "description": "App de movilidad y estiramientos para futbolistas, publicada en iOS. Rutinas guiadas con video y audio, seguimiento del progreso y modelo freemium.",
+        "linkLabel": "Ver en App Store"
+      },
       "13": {
         "title": "Wildash Games",
         "description": "Estudio de videojuegos. Arrow Wind publicado; Pig Rig, próximo título.",
